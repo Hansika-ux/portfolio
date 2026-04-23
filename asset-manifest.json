@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/portfolio/static/css/main.424bef21.css",
+    "main.js": "/portfolio/static/js/main.c0d70b64.js",
+    "static/media/hansika.png": "/portfolio/static/media/hansika.5e9602c91e67f2c3ae9f.png",
+    "index.html": "/portfolio/index.html",
+    "main.424bef21.css.map": "/portfolio/static/css/main.424bef21.css.map",
+    "main.c0d70b64.js.map": "/portfolio/static/js/main.c0d70b64.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.424bef21.css",
+    "static/js/main.c0d70b64.js"
+  ]
+}
